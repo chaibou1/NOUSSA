@@ -1,0 +1,18 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Un roi a pris le micro… et il a changé le nom de son pays.
+[  4.34 s]  19 avril 2018. Le Swaziland fête ses cinquante ans d'indépendance.
+[  9.00 s]  Et le même jour, son roi, Mswati III, fête… ses cinquante ans.
+[ 13.53 s]  Devant la foule, il annonce : le pays ne s'appelle plus Swaziland.
+[ 18.19 s]  Désormais, ce sera : le royaume d'Eswatini.
+[ 21.50 s]  Eswatini signifie « le pays des Swazis », dans la langue locale.
+[ 26.03 s]  Le roi veut tourner la page du nom colonial.
+[ 29.38 s]  Et il ajoute une raison inattendue : à l'étranger, on confond souvent son pays… avec la Suisse.
+[ 35.95 s]  Pas de référendum : le changement passe par un simple avis officiel.
+[ 40.74 s]  Car Mswati III est l'un des derniers monarques absolus du monde.
+[ 45.35 s]  C'est lui qui nomme le Premier ministre, et il peut dissoudre le Parlement.
+[ 50.64 s]  Il faut alors tout changer : les panneaux, les documents, les cartes…
+[ 55.55 s]  Aujourd'hui, à l'ONU, on dit bien : Eswatini.
+[ 58.96 s]  Un nouveau nom… décidé en un seul discours.
+[ 62.48 s]  Et toi, tu savais que le Swaziland n'existait plus ? Dis-le en commentaire.
