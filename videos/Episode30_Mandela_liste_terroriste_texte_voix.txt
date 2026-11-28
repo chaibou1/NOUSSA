@@ -1,0 +1,18 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Prix Nobel de la paix, ancien président… et pourtant, jusqu'en 2008, il était encore sur une liste américaine de surveillance antiterroriste.
+[  9.52 s]  Cet homme, c'est Nelson Mandela.
+[ 12.10 s]  Dans les années 1980, l'administration de Ronald Reagan classe son parti, l'ANC, parmi les organisations terroristes.
+[ 19.90 s]  L'ANC mène alors la lutte contre l'apartheid, y compris par les armes.
+[ 24.81 s]  Mandela, lui, est en prison depuis 1962.
+[ 27.90 s]  Il est libéré en 1990, reçoit le prix Nobel de la paix en 1993…
+[ 32.26 s]  … et devient président de l'Afrique du Sud en 1994.
+[ 36.07 s]  Mais aux États-Unis, son nom reste dans les fichiers.
+[ 39.96 s]  Pour entrer sur le territoire américain, il lui faut une autorisation spéciale.
+[ 45.45 s]  Même la secrétaire d'État Condoleezza Rice trouve la situation embarrassante.
+[ 50.87 s]  Il faut attendre juillet 2008 : le Congrès vote une loi, et George W. Bush la signe.
+[ 56.69 s]  Mandela et l'ANC sont enfin retirés de la liste.
+[ 60.25 s]  Juste à temps pour ses quatre-vingt-dix ans.
+[ 63.63 s]  Un héros mondial… resté « suspect » aux yeux de Washington pendant des années.
+[ 69.42 s]  Tu le savais ? Dis-le en commentaire.
