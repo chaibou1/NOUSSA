@@ -1,0 +1,18 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Des bandes rouges et blanches, une étoile… ce n'est pas le drapeau des États-Unis. C'est celui du Liberia.
+[  7.44 s]  Au début du XIXe siècle, aux États-Unis, l'American Colonization Society veut installer en Afrique des Noirs américains libres.
+[ 15.87 s]  Ses motivations sont ambiguës : certains membres veulent les aider, d'autres veulent surtout les éloigner du pays.
+[ 23.53 s]  En 1822, les premiers colons arrivent sur la côte ouest-africaine.
+[ 28.19 s]  Leur ville prend le nom du président américain James Monroe : Monrovia.
+[ 33.22 s]  Le 26 juillet 1847, le Liberia proclame son indépendance.
+[ 37.37 s]  Son premier président, Joseph Jenkins Roberts, est né en Virginie.
+[ 42.03 s]  Le drapeau s'inspire de celui des États-Unis : onze bandes… et une seule étoile.
+[ 47.75 s]  Mais les nouveaux arrivants et leurs descendants gardent le pouvoir.
+[ 52.53 s]  Les peuples autochtones, pourtant majoritaires, restent longtemps exclus de la vie politique.
+[ 58.94 s]  Cette domination dure plus d'un siècle.
+[ 61.98 s]  Jusqu'en 1980 : un coup d'État militaire, mené par Samuel Doe, y met fin dans la violence.
+[ 68.19 s]  Le pays entre ensuite dans des années de guerres civiles.
+[ 72.31 s]  Le Liberia : un pays de la liberté… mais pas pour tout le monde.
+[ 77.17 s]  Tu connaissais l'histoire du Liberia ? Dis-le en commentaire.
