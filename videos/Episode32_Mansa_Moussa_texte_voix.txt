@@ -1,0 +1,18 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Il a dépensé tellement d'or… qu'il aurait fait baisser le prix de l'or en Égypte.
+[  5.83 s]  1324. Mansa Moussa, souverain de l'empire du Mali, part en pèlerinage vers La Mecque.
+[ 11.71 s]  Son empire contrôle d'immenses gisements d'or en Afrique de l'Ouest.
+[ 16.50 s]  Sa caravane impressionne : des milliers de personnes, selon les chroniqueurs, et des chameaux chargés d'or.
+[ 23.71 s]  En passant par Le Caire, il donne et dépense tant d'or…
+[ 27.64 s]  … que, d'après le chroniqueur al-Umari, sa valeur y baisse pendant des années.
+[ 33.12 s]  Les historiens débattent encore de l'ampleur exacte de cet effet.
+[ 37.71 s]  Mais une chose est sûre : le monde découvre l'empire du Mali.
+[ 42.18 s]  En 1375, une carte européenne, l'Atlas catalan, le représente… une pépite d'or à la main.
+[ 48.37 s]  Selon la tradition, il fait aussi bâtir la mosquée de Djinguereber, à Tombouctou.
+[ 53.99 s]  Tombouctou devient un grand centre de savoir.
+[ 57.41 s]  Aujourd'hui, on le présente souvent comme l'homme le plus riche de l'histoire.
+[ 62.84 s]  Mais sa fortune est impossible à chiffrer précisément.
+[ 66.84 s]  Une richesse… devenue légendaire depuis sept siècles.
+[ 71.04 s]  Tu connaissais Mansa Moussa ? Dis-le en commentaire.
