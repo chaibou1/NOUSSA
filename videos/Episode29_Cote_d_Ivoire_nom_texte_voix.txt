@@ -1,0 +1,18 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Ne dis plus « Ivory Coast ». Depuis 1985, ce pays demande qu'on dise son nom… en français, partout dans le monde.
+[  7.75 s]  Bienvenue en Côte d'Ivoire, sous Félix Houphouët-Boigny.
+[ 11.83 s]  Président depuis l'indépendance en 1960, il dirige le pays pendant plus de trente ans.
+[ 17.83 s]  En 1983, il fait de son village natal, Yamoussoukro, la capitale officielle.
+[ 23.19 s]  Puis, en 1985, son gouvernement annonce : le nom du pays ne doit plus être traduit.
+[ 28.94 s]  Ni « Ivory Coast » en anglais, ni « Elfenbeinküste » en allemand. Seulement : Côte d'Ivoire.
+[ 35.28 s]  Les Nations unies et les ambassades sont priées de suivre.
+[ 39.47 s]  Et à Yamoussoukro, le président fait construire… une basilique géante.
+[ 44.48 s]  Inspirée de Saint-Pierre de Rome, elle est souvent présentée comme la plus grande église du monde.
+[ 51.20 s]  Son coût est estimé à plusieurs centaines de millions de dollars.
+[ 55.84 s]  En 1990, le pape Jean-Paul II vient la consacrer.
+[ 59.52 s]  Houphouët-Boigny meurt en 1993.
+[ 62.03 s]  Mais la règle, elle, est restée : à l'ONU, on écrit toujours Côte d'Ivoire.
+[ 67.27 s]  Même si beaucoup de médias anglophones disent encore… Ivory Coast.
+[ 72.21 s]  Et toi, tu dis comment ? Dis-le en commentaire.
