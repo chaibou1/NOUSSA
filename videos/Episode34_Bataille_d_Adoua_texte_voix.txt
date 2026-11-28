@@ -1,0 +1,18 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  1896. Une armée européenne vient conquérir un pays africain… et elle est écrasée.
+[  5.83 s]  À la fin du XIXe siècle, les puissances européennes se partagent l'Afrique.
+[ 11.06 s]  L'Italie vise l'Éthiopie.
+[ 13.13 s]  Un traité signé en 1889 sert de prétexte : la version italienne fait de l'Éthiopie un protectorat… la version en amharique, non.
+[ 21.67 s]  L'empereur Ménélik II refuse de se soumettre.
+[ 25.09 s]  Le 1er mars 1896, près d'Adoua, son armée affronte les troupes italiennes.
+[ 30.26 s]  Les Éthiopiens sont beaucoup plus nombreux, et bien armés.
+[ 34.40 s]  En une seule journée, l'armée italienne est mise en déroute.
+[ 38.75 s]  Des milliers de soldats y perdent la vie.
+[ 41.93 s]  L'impératrice Taytu Betul joue elle aussi un rôle clé dans cette guerre.
+[ 47.02 s]  En octobre 1896, le traité d'Addis-Abeba reconnaît l'indépendance de l'Éthiopie.
+[ 52.63 s]  Adoua devient un symbole pour toute l'Afrique… et pour sa diaspora.
+[ 57.50 s]  L'Italie reviendra en 1935, et occupera le pays jusqu'en 1941.
+[ 61.95 s]  Mais Adoua reste la preuve que la conquête n'était pas inévitable.
+[ 66.89 s]  Tu connaissais la bataille d'Adoua ? Dis-le en commentaire.
