@@ -1,0 +1,18 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Le nom de ce pays a été inventé… par un élève, lors d'un concours.
+[  4.86 s]  Avril 1964. Deux pays s'unissent : le Tanganyika et Zanzibar.
+[  9.19 s]  Le Tanganyika, sur le continent, dirigé par Julius Nyerere. Zanzibar, un archipel de l'océan Indien.
+[ 15.97 s]  Mais comment appeler ce nouveau pays ?
+[ 18.90 s]  Au début, c'est la « République unie du Tanganyika et de Zanzibar ». Un peu long…
+[ 24.57 s]  Alors un concours est lancé dans la presse pour lui trouver un nom.
+[ 29.29 s]  Un jeune élève, Mohammed Iqbal Dar, envoie sa proposition.
+[ 33.49 s]  Il prend « TAN » de Tanganyika, « ZAN » de Zanzibar…
+[ 37.24 s]  … ajoute un « I » pour Iqbal, et un « A » pour Ahmadiyya, sa communauté religieuse.
+[ 43.05 s]  Résultat : T-A-N-Z-A-N-I-A. Tanzania.
+[ 46.01 s]  Son idée est retenue. Selon les récits, il reçoit deux cents shillings.
+[ 51.04 s]  En octobre 1964, le pays devient officiellement la République unie de Tanzanie.
+[ 56.59 s]  Mohammed Iqbal Dar s'installe ensuite au Royaume-Uni, où il meurt en 2025.
+[ 61.81 s]  Un nom porté aujourd'hui par plus de soixante millions de personnes… né de l'idée d'un élève.
+[ 68.41 s]  Tu connaissais l'origine du nom Tanzanie ? Dis-le en commentaire.
