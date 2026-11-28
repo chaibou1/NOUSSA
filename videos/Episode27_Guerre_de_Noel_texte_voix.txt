@@ -1,0 +1,18 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Une guerre qui commence le jour de Noël… et qui ne dure que cinq jours.
+[  5.18 s]  25 décembre 1985. Le Mali contre le Burkina Faso.
+[  8.81 s]  L'enjeu : la bande d'Agacher, une bande de terre d'environ cent soixante kilomètres le long de la frontière.
+[ 15.99 s]  On la dit riche en gaz et en minerais.
+[ 18.94 s]  Déjà en 1974, les deux pays s'étaient affrontés pour ce bout de désert.
+[ 23.97 s]  En 1985, au Burkina, c'est Thomas Sankara qui dirige. Au Mali, Moussa Traoré.
+[ 29.39 s]  Le jour de Noël, les combats éclatent. Des avions bombardent des villes burkinabè.
+[ 35.08 s]  Les affrontements durent cinq jours. Le bilan : des dizaines de morts, peut-être plus d'une centaine.
+[ 41.92 s]  Le 30 décembre, un cessez-le-feu est obtenu grâce à une médiation africaine.
+[ 47.22 s]  Les deux pays se tournent alors vers la Cour internationale de justice.
+[ 52.25 s]  Le 22 décembre 1986, presque un an après la guerre, la Cour rend sa décision.
+[ 57.62 s]  Elle coupe la bande… en deux parts presque égales.
+[ 61.34 s]  Et les deux pays acceptent.
+[ 63.68 s]  Une guerre de cinq jours, réglée par… un trait sur une carte.
+[ 68.33 s]  Tu connaissais la guerre de Noël ? Dis-le en commentaire.
