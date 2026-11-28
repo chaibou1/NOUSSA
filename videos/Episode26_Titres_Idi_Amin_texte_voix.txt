@@ -1,0 +1,18 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Maréchal, docteur, président à vie… seigneur de toutes les bêtes de la terre et des poissons des mers. Et conquérant de l'Empire britannique.
+[  9.93 s]  Tous ces titres, un seul homme se les est donnés : Idi Amin Dada.
+[ 15.00 s]  Ouganda, 1971. Cet officier, ancien champion de boxe, prend le pouvoir par un coup d'État.
+[ 23.91 s]  Au début, une partie de la population l'acclame.
+[ 27.95 s]  Mais très vite, la terreur s'installe : opposants, journalistes, soldats… disparaissent.
+[ 35.59 s]  En août 1972, il donne quatre-vingt-dix jours aux Asiatiques du pays pour partir.
+[ 42.06 s]  Des dizaines de milliers de personnes, installées depuis des générations, doivent tout abandonner.
+[ 48.66 s]  L'économie s'effondre.
+[ 50.61 s]  Pendant ce temps, il s'invente des titres… et se dit même « roi d'Écosse » non couronné.
+[ 56.73 s]  En 1978, il envahit la région tanzanienne de la Kagera.
+[ 60.76 s]  Grave erreur : la Tanzanie contre-attaque, avec des exilés ougandais.
+[ 65.66 s]  En avril 1979, Kampala tombe. Amin s'enfuit.
+[ 68.95 s]  Il finit sa vie en exil en Arabie saoudite, où il meurt en 2003.
+[ 73.53 s]  Son régime aurait fait des centaines de milliers de morts.
+[ 77.99 s]  Tu connaissais tous ses titres ? Dis-le en commentaire.
