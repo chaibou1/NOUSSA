@@ -1,0 +1,17 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Un discours… et l'un des canaux les plus importants du monde change de propriétaire.
+[  6.02 s]  26 juillet 1956, à Alexandrie.
+[  8.46 s]  Le président égyptien Gamal Abdel Nasser annonce la nationalisation du canal de Suez.
+[ 14.35 s]  Jusque-là, le canal est exploité par une compagnie dominée par des intérêts britanniques et français.
+[ 21.14 s]  Nasser veut ses revenus, notamment pour financer le barrage d'Assouan.
+[ 26.10 s]  Londres et Paris sont furieux.
+[ 28.55 s]  En octobre, Israël attaque dans le Sinaï. Puis la France et le Royaume-Uni envoient leurs troupes.
+[ 35.20 s]  Mais les États-Unis et l'Union soviétique exigent leur retrait.
+[ 39.66 s]  Sous la pression, les troupes françaises et britanniques quittent l'Égypte.
+[ 44.95 s]  Le canal reste égyptien.
+[ 47.00 s]  Pour Nasser, c'est une victoire politique immense dans le monde arabe et en Afrique.
+[ 52.82 s]  Pour Londres et Paris, c'est une humiliation.
+[ 56.26 s]  Aujourd'hui encore, une part importante du commerce maritime mondial passe par Suez.
+[ 62.28 s]  Tu connaissais la crise de Suez ? Dis-le en commentaire.
