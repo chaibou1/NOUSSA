@@ -1,0 +1,17 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Un matin, tout un pays a dû changer de côté de la route.
+[  4.21 s]  Nigeria, 2 avril 1972.
+[  6.13 s]  Héritage britannique oblige, on roulait jusque-là… à gauche.
+[ 10.48 s]  Mais les voisins, d'anciennes colonies françaises, roulent à droite.
+[ 15.26 s]  Aux frontières, c'est compliqué et dangereux.
+[ 18.68 s]  Le gouvernement militaire décide donc de basculer : tout le monde passera à droite.
+[ 24.48 s]  Des mois de préparation : campagnes d'information, panneaux à refaire, carrefours à repenser.
+[ 30.76 s]  Une loi est adoptée en février 1972.
+[ 33.58 s]  Et le jour J, à l'aube, la circulation change de côté.
+[ 37.59 s]  Les bus et les voitures conçus pour la gauche deviennent soudain mal adaptés.
+[ 42.95 s]  Il faudra des années pour renouveler les véhicules.
+[ 46.76 s]  D'autres pays ont fait pareil, comme la Suède en 1967… ou le Ghana en 1974.
+[ 52.05 s]  Un seul matin… pour changer les habitudes de tout un pays.
+[ 56.59 s]  Tu savais que le Nigeria roulait à gauche ? Dis-le en commentaire.
