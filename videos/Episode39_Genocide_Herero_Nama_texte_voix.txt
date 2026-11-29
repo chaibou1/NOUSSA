@@ -1,0 +1,17 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Le premier génocide du XXe siècle… a eu lieu en Afrique.
+[  4.21 s]  Namibie, alors colonie allemande : le Sud-Ouest africain allemand.
+[  8.92 s]  Les colons s'emparent des terres et du bétail des peuples herero et nama.
+[ 14.08 s]  En 1904, les Herero se soulèvent.
+[ 16.73 s]  Après la bataille du Waterberg, le général allemand Lothar von Trotha lance un ordre d'extermination.
+[ 23.56 s]  Des milliers d'Herero sont repoussés dans le désert de l'Omaheke, où beaucoup meurent de soif.
+[ 30.03 s]  Les Nama se soulèvent à leur tour, et subissent la même répression.
+[ 34.80 s]  Les survivants sont enfermés dans des camps de concentration, comme celui de l'île aux Requins.
+[ 41.38 s]  Selon les estimations, la majorité des Herero et environ la moitié des Nama meurent.
+[ 47.25 s]  Pendant plus d'un siècle, l'Allemagne refuse de parler de génocide.
+[ 52.02 s]  En mai 2021, elle le reconnaît officiellement.
+[ 55.45 s]  Elle promet plus d'un milliard d'euros d'aide au développement sur trente ans.
+[ 60.93 s]  Mais des représentants herero et nama rejettent l'accord : ils réclament de vraies réparations.
+[ 67.54 s]  Tu connaissais cette histoire ? Dis-le en commentaire.
