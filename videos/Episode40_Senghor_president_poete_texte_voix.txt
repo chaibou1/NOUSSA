@@ -1,0 +1,17 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  En Afrique, peu de présidents ont quitté le pouvoir d'eux-mêmes. Lui, il l'a fait… en 1980.
+[  6.47 s]  Léopold Sédar Senghor.
+[  8.41 s]  Poète, agrégé de grammaire, il est l'une des grandes voix de la Négritude.
+[ 13.64 s]  En 1960, il devient le premier président du Sénégal indépendant.
+[ 18.22 s]  Son règne n'est pas sans ombres : tensions politiques, parti dominant, opposants arrêtés.
+[ 24.41 s]  Mais le 31 décembre 1980, il annonce sa démission.
+[ 28.10 s]  Il laisse le pouvoir à son Premier ministre, Abdou Diouf.
+[ 32.23 s]  C'est l'un des premiers chefs d'État africains à partir ainsi, de son plein gré.
+[ 37.79 s]  Il part vivre en France, en Normandie.
+[ 40.74 s]  En 1983, il devient le premier Africain élu à l'Académie française.
+[ 45.52 s]  Il meurt en 2001, à l'âge de quatre-vingt-quinze ans.
+[ 49.45 s]  Aujourd'hui, l'aéroport de Dakar et de nombreuses écoles portent son nom.
+[ 54.61 s]  Un président… qui a su s'arrêter.
+[ 57.45 s]  Tu connaissais Senghor ? Dis-le en commentaire.
