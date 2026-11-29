@@ -1,0 +1,16 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Dans ce pays, un simple sac plastique peut être confisqué… dès l'aéroport.
+[  5.37 s]  Bienvenue au Rwanda.
+[  7.18 s]  En 2008, le pays adopte une loi qui interdit les sacs en plastique.
+[ 11.90 s]  Les fabriquer, les vendre, les utiliser : tout est interdit.
+[ 16.18 s]  Les commerçants passent au papier et au tissu.
+[ 19.65 s]  À l'arrivée, les voyageurs peuvent voir leurs sacs plastiques retirés.
+[ 24.62 s]  Et une fois par mois, le dernier samedi, c'est l'Umuganda : une matinée de travaux collectifs.
+[ 30.97 s]  Les habitants nettoient les rues, réparent, plantent.
+[ 34.91 s]  Résultat : Kigali est souvent citée parmi les villes les plus propres d'Afrique.
+[ 40.52 s]  Mais il y a aussi des critiques : contrebande de sacs, amendes lourdes, et un contrôle très strict de l'État.
+[ 47.86 s]  Depuis, d'autres pays africains ont suivi, comme le Kenya en 2017.
+[ 52.57 s]  Un petit sac… devenu une affaire d'État.
+[ 55.88 s]  Toi, tu serais pour l'interdiction chez toi ? Dis-le en commentaire.
