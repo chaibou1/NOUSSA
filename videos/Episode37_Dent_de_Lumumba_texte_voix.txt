@@ -1,0 +1,17 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  En 2022, la Belgique rend à une famille congolaise… une dent.
+[  4.54 s]  C'est tout ce qui reste de Patrice Lumumba.
+[  7.84 s]  En 1960, il devient le premier Premier ministre du Congo indépendant.
+[ 12.75 s]  Le 30 juin, jour de l'indépendance, il prononce un discours qui dénonce la colonisation, devant le roi des Belges.
+[ 20.41 s]  Quelques mois plus tard, il est renversé et arrêté.
+[ 24.21 s]  Le 17 janvier 1961, il est exécuté au Katanga, avec deux compagnons.
+[ 29.00 s]  Des responsables belges et katangais sont impliqués.
+[ 32.81 s]  Pour faire disparaître les corps, un policier belge les dissout dans l'acide.
+[ 38.23 s]  Mais il garde une dent… pendant des décennies.
+[ 41.73 s]  En 2016, la justice belge saisit cette dent chez sa fille.
+[ 45.93 s]  Le 20 juin 2022, elle est remise à la famille de Lumumba, à Bruxelles.
+[ 50.84 s]  Quelques jours plus tard, elle est inhumée à Kinshasa, dans un mausolée.
+[ 55.94 s]  Soixante et un ans après sa mort.
+[ 58.78 s]  Tu connaissais l'histoire de Lumumba ? Dis-le en commentaire.
