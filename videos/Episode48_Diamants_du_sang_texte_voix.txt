@@ -1,0 +1,15 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Une pierre qui brille… et qui a financé une guerre.
+[  3.89 s]  Sierra Leone, 1991. Une guerre civile éclate.
+[  7.30 s]  Les rebelles du RUF prennent le contrôle de zones riches en diamants.
+[ 12.20 s]  Les pierres, souvent extraites par le travail forcé, servent à acheter des armes.
+[ 17.88 s]  La guerre est marquée par des atrocités contre les civils, notamment des mutilations.
+[ 23.81 s]  On parle alors de « diamants du sang ».
+[ 26.86 s]  En 2000, des États et l'industrie se réunissent à Kimberley, en Afrique du Sud.
+[ 32.41 s]  En 2003 naît le processus de Kimberley : un certificat d'origine pour les diamants bruts.
+[ 38.60 s]  La guerre en Sierra Leone prend fin en 2002. Elle a fait des dizaines de milliers de morts.
+[ 44.92 s]  Mais le système est critiqué : contrôles imparfaits, définition trop étroite.
+[ 50.34 s]  Avant d'acheter un diamant… sait-on vraiment d'où il vient ?
+[ 54.93 s]  Tu connaissais cette histoire ? Dis-le en commentaire.
