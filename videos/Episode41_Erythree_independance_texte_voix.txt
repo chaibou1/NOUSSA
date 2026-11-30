@@ -1,0 +1,16 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Un référendum gagné avec 99,8 % de oui. Ce n'était pas une élection truquée : c'était la naissance d'un pays.
+[  7.63 s]  L'Érythrée, ancienne colonie italienne au bord de la mer Rouge.
+[ 12.10 s]  En 1952, elle est fédérée à l'Éthiopie.
+[ 15.06 s]  Dix ans plus tard, l'empereur Haïlé Sélassié l'annexe purement et simplement.
+[ 20.48 s]  La lutte armée a déjà commencé en 1961. Elle va durer trente ans.
+[ 25.12 s]  En 1991, les combattants érythréens entrent dans Asmara.
+[ 29.26 s]  En avril 1993, un référendum est organisé sous observation de l'ONU.
+[ 34.05 s]  Résultat : 99,8 % pour l'indépendance.
+[ 37.03 s]  Le 24 mai 1993, l'Érythrée devient officiellement indépendante.
+[ 41.54 s]  Mais de 1998 à 2000, une nouvelle guerre contre l'Éthiopie fait des dizaines de milliers de morts.
+[ 48.19 s]  Et depuis l'indépendance, aucune élection présidentielle n'a eu lieu.
+[ 53.04 s]  Isaias Afwerki dirige le pays depuis 1993.
+[ 56.41 s]  Tu connaissais l'histoire de l'Érythrée ? Dis-le en commentaire.
