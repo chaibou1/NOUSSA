@@ -1,0 +1,15 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Trois cent cinquante mille personnes marchent vers le désert… sans armes, avec des drapeaux.
+[  6.54 s]  1975. Le Sahara occidental est encore une colonie espagnole.
+[ 10.86 s]  Le Maroc et la Mauritanie le revendiquent. Le Front Polisario réclame l'indépendance.
+[ 16.79 s]  Le 16 octobre, la Cour internationale de justice reconnaît des liens historiques… mais pas de souveraineté marocaine ou mauritanienne.
+[ 25.72 s]  Le jour même, le roi Hassan II annonce une grande marche.
+[ 29.84 s]  Le 6 novembre 1975, environ trois cent cinquante mille Marocains franchissent la frontière.
+[ 36.16 s]  L'Espagne, alors que Franco est mourant, négocie : ce sont les accords de Madrid, le 14 novembre.
+[ 42.70 s]  Le territoire est partagé entre le Maroc et la Mauritanie.
+[ 46.89 s]  Le Polisario proclame la République arabe sahraouie démocratique, et prend les armes.
+[ 52.83 s]  En 1991, un cessez-le-feu prévoit un référendum d'autodétermination… qui n'a jamais eu lieu.
+[ 59.21 s]  Aujourd'hui encore, le statut du Sahara occidental reste disputé.
+[ 64.09 s]  Tu connaissais la Marche verte ? Dis-le en commentaire.
