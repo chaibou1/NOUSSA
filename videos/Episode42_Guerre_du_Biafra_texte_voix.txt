@@ -1,0 +1,16 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Trois ans de guerre, et des images d'enfants affamés qui ont bouleversé le monde.
+[  5.83 s]  Nigeria, 30 mai 1967.
+[  7.62 s]  Le lieutenant-colonel Odumegwu Ojukwu proclame l'indépendance de la République du Biafra, dans le sud-est du pays.
+[ 15.28 s]  L'année précédente, des massacres d'Igbo dans le nord ont poussé beaucoup d'entre eux à fuir vers leur région.
+[ 22.69 s]  Le gouvernement fédéral refuse la sécession. En juillet 1967, la guerre éclate.
+[ 28.24 s]  Le Biafra est encerclé. Le blocus empêche la nourriture d'entrer.
+[ 32.88 s]  La famine fait des centaines de milliers de morts. Peut-être plus d'un million, selon les estimations.
+[ 39.91 s]  Un pont aérien humanitaire s'organise, de nuit, depuis l'île de São Tomé.
+[ 45.07 s]  Des médecins français qui y ont travaillé fondent ensuite Médecins sans frontières, en 1971.
+[ 51.46 s]  En janvier 1970, le Biafra capitule. Ojukwu part en exil.
+[ 55.58 s]  Le chef de l'État nigérian, Yakubu Gowon, proclame : « ni vainqueur, ni vaincu ».
+[ 61.26 s]  Aujourd'hui encore, le souvenir du Biafra reste sensible au Nigeria.
+[ 66.34 s]  Tu connaissais l'histoire du Biafra ? Dis-le en commentaire.
