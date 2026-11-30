@@ -1,0 +1,15 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Elle a commencé avec quelques arbres. Des décennies plus tard : plus de trente millions.
+[  6.28 s]  Wangari Maathai, Kenya.
+[  8.29 s]  En 1971, elle devient la première femme d'Afrique de l'Est et centrale à obtenir un doctorat.
+[ 14.74 s]  En 1977, elle fonde le mouvement de la Ceinture verte.
+[ 18.74 s]  L'idée : payer des femmes rurales pour planter des arbres. Contre l'érosion, pour l'eau, pour le bois de chauffe.
+[ 26.34 s]  Elle s'oppose aussi au régime du président Daniel arap Moi.
+[ 30.60 s]  En 1989, elle fait échouer un projet de tour géante dans le parc Uhuru, à Nairobi.
+[ 36.29 s]  Elle est frappée, arrêtée à plusieurs reprises.
+[ 39.83 s]  En 2004, elle reçoit le prix Nobel de la paix : la première femme africaine à l'obtenir.
+[ 45.96 s]  Elle meurt en 2011.
+[ 47.70 s]  Son mouvement a planté plus de trente millions d'arbres.
+[ 51.99 s]  Tu connaissais Wangari Maathai ? Dis-le en commentaire.
