@@ -1,0 +1,16 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Un aéroport en Ouganda, une centaine d'otages… et un assaut d'environ quatre-vingt-dix minutes.
+[  6.73 s]  27 juin 1976 : un vol Air France Tel-Aviv–Paris est détourné après une escale à Athènes.
+[ 12.74 s]  Les pirates de l'air font atterrir l'avion à Entebbe, en Ouganda.
+[ 17.34 s]  Idi Amin accueille les preneurs d'otages et les soutient.
+[ 21.47 s]  La plupart des otages non israéliens sont relâchés.
+[ 25.16 s]  Environ cent otages restent, avec l'équipage d'Air France, qui refuse de les abandonner.
+[ 31.28 s]  Dans la nuit du 3 au 4 juillet, des commandos israéliens atterrissent à Entebbe.
+[ 36.84 s]  L'assaut dure environ quatre-vingt-dix minutes.
+[ 40.39 s]  Trois otages sont tués pendant l'opération. Une quatrième, Dora Bloch, hospitalisée à Kampala, est assassinée ensuite.
+[ 48.30 s]  Le chef du commando, Yonatan Netanyahou, est tué.
+[ 51.98 s]  Des dizaines de soldats ougandais meurent, et une partie de l'aviation ougandaise est détruite au sol.
+[ 59.01 s]  Pour Idi Amin, c'est une humiliation.
+[ 62.07 s]  Tu connaissais le raid d'Entebbe ? Dis-le en commentaire.
