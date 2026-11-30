@@ -1,0 +1,15 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Le plus jeune pays du monde n'a même pas vingt ans.
+[  3.89 s]  9 juillet 2011 : le Soudan du Sud devient indépendant.
+[  7.82 s]  Avant cela, des décennies de guerres entre le nord et le sud du Soudan.
+[ 12.86 s]  La seconde guerre civile, de 1983 à 2005, aurait fait environ deux millions de morts.
+[ 18.79 s]  En 2005, un accord de paix prévoit un référendum.
+[ 22.46 s]  En janvier 2011, 98,8 % des votants choisissent l'indépendance.
+[ 26.98 s]  Capitale : Djouba. Premier président : Salva Kiir.
+[ 30.72 s]  Le pays a du pétrole… mais il doit passer par les oléoducs du Soudan pour l'exporter.
+[ 36.65 s]  En décembre 2013, une guerre civile éclate entre les partisans de Salva Kiir et ceux de Riek Machar.
+[ 43.43 s]  Elle fait des centaines de milliers de morts et des millions de déplacés.
+[ 48.59 s]  Un accord de paix est signé en 2018, mais la situation reste fragile.
+[ 53.64 s]  Tu savais que c'était le plus jeune pays du monde ? Dis-le en commentaire.
