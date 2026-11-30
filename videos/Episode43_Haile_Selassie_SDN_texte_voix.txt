@@ -1,0 +1,16 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Un empereur africain lance un avertissement au monde entier. Personne ne l'écoute.
+[  5.89 s]  Octobre 1935 : l'Italie de Mussolini envahit l'Éthiopie.
+[  9.95 s]  L'armée italienne utilise des gaz toxiques, dont l'ypérite, contre les soldats et les civils.
+[ 16.29 s]  En mai 1936, Addis-Abeba tombe. L'empereur Haïlé Sélassié part en exil.
+[ 21.32 s]  Le 30 juin 1936, il prend la parole à Genève, devant la Société des Nations.
+[ 26.62 s]  Dans la salle, des journalistes italiens le sifflent.
+[ 30.56 s]  Il demande aux nations de faire respecter leurs engagements de sécurité collective.
+[ 36.36 s]  Selon une formule restée célèbre : « C'est nous aujourd'hui. Ce sera vous demain. »
+[ 42.33 s]  Quelques jours plus tard, la Société des Nations lève ses sanctions contre l'Italie.
+[ 48.20 s]  Trois ans après, la Seconde Guerre mondiale éclate.
+[ 52.01 s]  En 1941, avec l'aide britannique, Haïlé Sélassié rentre à Addis-Abeba.
+[ 56.98 s]  Le magazine Time l'avait nommé Homme de l'année 1935.
+[ 61.07 s]  Tu connaissais ce discours ? Dis-le en commentaire.
