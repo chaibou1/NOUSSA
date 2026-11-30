@@ -1,0 +1,15 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  25 mai 1963, Addis-Abeba : trente-deux pays africains signent une charte commune.
+[  5.83 s]  C'est la naissance de l'Organisation de l'unité africaine : l'OUA.
+[ 10.53 s]  L'empereur Haïlé Sélassié accueille les chefs d'État.
+[ 14.47 s]  Deux visions s'opposent : Kwame Nkrumah veut des États-Unis d'Afrique, tout de suite…
+[ 20.26 s]  … d'autres préfèrent une simple coopération entre États souverains.
+[ 25.03 s]  C'est la seconde qui l'emporte, avec un principe clé : la non-ingérence.
+[ 30.12 s]  L'OUA soutient les luttes contre la colonisation et contre l'apartheid.
+[ 35.16 s]  Mais elle est aussi critiquée : on la surnomme parfois le « club des chefs d'État ».
+[ 41.02 s]  En 2002, à Durban, elle est remplacée par l'Union africaine.
+[ 45.34 s]  L'Union africaine, elle, peut suspendre un pays après un coup d'État.
+[ 50.25 s]  Et chaque 25 mai, on célèbre la Journée de l'Afrique.
+[ 54.34 s]  Tu fêtes la Journée de l'Afrique ? Dis-le en commentaire.
