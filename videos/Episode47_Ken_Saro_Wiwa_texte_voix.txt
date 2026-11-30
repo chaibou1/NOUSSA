@@ -1,0 +1,16 @@
+Texte de la narration (voix à générer : ElevenLabs « Daniel », eleven_multilingual_v2)
+Chaque phrase doit commencer au temps indiqué (début de phrase, en secondes).
+
+[  0.15 s]  Un écrivain pendu… pour avoir défendu son peuple face au pétrole.
+[  4.79 s]  Delta du Niger, Nigeria. Le pétrole y est exploité depuis la fin des années 1950.
+[ 10.47 s]  Pour le peuple ogoni, c'est surtout la pollution : marées noires, torchères, terres agricoles abîmées.
+[ 17.37 s]  Ken Saro-Wiwa, écrivain et producteur de télévision, prend leur défense.
+[ 22.47 s]  En 1990, il cofonde le MOSOP, le Mouvement pour la survie du peuple ogoni.
+[ 27.69 s]  En janvier 1993, des centaines de milliers d'Ogoni manifestent pacifiquement.
+[ 33.11 s]  Le régime militaire de Sani Abacha réprime.
+[ 36.39 s]  En 1994, Saro-Wiwa est arrêté, accusé d'être impliqué dans le meurtre de quatre chefs ogoni.
+[ 42.77 s]  Un tribunal spécial le condamne, au terme d'un procès dénoncé comme inéquitable.
+[ 48.39 s]  Le 10 novembre 1995, il est pendu, avec huit autres militants.
+[ 52.87 s]  Le Nigeria est suspendu du Commonwealth.
+[ 55.95 s]  En 2009, Shell accepte de verser 15,5 millions de dollars dans un accord, sans reconnaître de responsabilité.
+[ 63.58 s]  Tu connaissais Ken Saro-Wiwa ? Dis-le en commentaire.
