@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1920, height=1080, initial-scale=1, user-scalable=no">
+  <title>Noussa TV</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Splash -->
+  <div id="splash" class="screen active">
+    <div class="splash-logo">Noussa&nbsp;TV</div>
+    <div class="splash-sub" data-i18n="splash_loading">Chargement…</div>
+  </div>
+
+  <!-- Setup / Login -->
+  <div id="setup" class="screen">
+    <div class="setup-card">
+      <h1 data-i18n="setup_title">Configurer la source</h1>
+
+      <div class="tabs" id="setup-tabs">
+        <button class="tab focusable" data-tab="m3u" data-i18n="setup_tab_m3u">Playlist M3U</button>
+        <button class="tab focusable" data-tab="xtream" data-i18n="setup_tab_xtream">Xtream Codes</button>
+      </div>
+
+      <div class="tab-pane" id="pane-m3u">
+        <label data-i18n="setup_m3u_url">URL de la playlist (.m3u / .m3u8)</label>
+        <input id="in-m3u" class="focusable" type="text" inputmode="url"
+               placeholder="http://exemple.com/playlist.m3u">
+      </div>
+
+      <div class="tab-pane hidden" id="pane-xtream">
+        <label data-i18n="setup_x_host">Adresse du serveur</label>
+        <input id="in-x-host" class="focusable" type="text" placeholder="http://exemple.com:8080">
+        <label data-i18n="setup_x_user">Identifiant</label>
+        <input id="in-x-user" class="focusable" type="text">
+        <label data-i18n="setup_x_pass">Mot de passe</label>
+        <input id="in-x-pass" class="focusable" type="text">
+      </div>
+
+      <div class="setup-row">
+        <label data-i18n="setup_lang">Langue</label>
+        <div class="lang-row" id="lang-row"></div>
+      </div>
+
+      <div class="setup-actions">
+        <button id="btn-load" class="btn primary focusable" data-i18n="setup_load">Charger</button>
+      </div>
+      <div id="setup-error" class="error" hidden></div>
+    </div>
+  </div>
+
+  <!-- Main browse -->
+  <div id="browse" class="screen">
+    <div class="topbar">
+      <div class="brand">Noussa&nbsp;TV</div>
+      <div class="topbar-right">
+        <span id="clock" class="clock"></span>
+        <button id="btn-settings" class="icon-btn focusable" title="Réglages" data-i18n-title="nav_settings">⚙</button>
+      </div>
+    </div>
+    <div class="browse-body">
+      <nav id="categories" class="categories" aria-label="categories"></nav>
+      <section class="channels-wrap">
+        <div id="channels" class="channels" role="list"></div>
+        <div id="channels-empty" class="empty" hidden data-i18n="browse_empty">Aucune chaîne.</div>
+      </section>
+    </div>
+    <div class="hint" data-i18n="browse_hint">OK : lire · ◀ ▶ : catégories · Retour : quitter</div>
+  </div>
+
+  <!-- Player -->
+  <div id="player" class="screen">
+    <video id="video" playsinline></video>
+    <div id="player-osd" class="osd">
+      <div class="osd-top">
+        <span id="osd-num" class="osd-num"></span>
+        <span id="osd-name" class="osd-name"></span>
+      </div>
+      <div id="osd-spin" class="spinner" hidden></div>
+      <div class="osd-bottom">
+        <span id="osd-cat" class="osd-cat"></span>
+        <span id="osd-hint" class="osd-hint" data-i18n="player_hint">▲▼ : changer de chaîne · Retour : liste</span>
+      </div>
+    </div>
+    <div id="player-error" class="player-error" hidden></div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/m3u.js"></script>
+  <script src="js/xtream.js"></script>
+  <script src="js/spatial.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
